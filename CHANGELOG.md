@@ -2,14 +2,13 @@
 
 All notable changes and bumped dependencies for `russellmilliner/upnote-api` are documented in this file.
 
-## [v0.2.6-deps](https://github.com/russellmilliner/upnote-api/releases/tag/v0.2.6-deps) — 2026-11-19
+## [v0.2.6-deps](https://github.com/russellmilliner/upnote-api/releases/tag/v0.2.6-deps) — 2026-11-28
 
-### 📦 Bumped Dependencies (2 packages)
+### 📦 Bumped Dependencies (1 package)
 
 | Package | Previous | Updated | Scope |
 | :--- | :--- | :--- | :--- |
-| `fastapi` | `0.164.0` | **`0.165.0`** | Direct (`pyproject.toml`) |
-| `pydantic` | `2.14.3` | **`2.14.4`** | Direct (`pyproject.toml`) |
+| `uvicorn` | `0.54.0` | **`0.55.0`** | Direct (`pyproject.toml`) |
 
 ## [v0.2.6](https://github.com/russellmilliner/upnote-api/releases/tag/v0.2.6) — 2026-11-18
 
