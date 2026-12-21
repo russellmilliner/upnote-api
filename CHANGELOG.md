@@ -2,6 +2,33 @@
 
 All notable changes and bumped dependencies for `russellmilliner/upnote-api` are documented in this file.
 
+## [v0.2.7](https://github.com/russellmilliner/upnote-api/releases/tag/v0.2.7) — 2026-12-21
+
+### Highlights
+- Update Python dependencies: fastapi 0.168.4, uvicorn 0.58.0, pydantic 2.14.4, mcp 2.4.0.
+
+### Commits
+- chore(deps): update dependencies (fastapi 0.168.4) (f23c952)
+- chore(deps): update dependencies (fastapi 0.168.3, uvicorn 0.58.0, mcp 2.4.0) (438c6ed)
+- chore(deps): update dependencies (fastapi 0.168.1) (9b227c1)
+- chore(deps): update dependencies (uvicorn 0.57.0) (2cca630)
+- chore(deps): update dependencies (fastapi 0.168.0) (8b3e171)
+- chore(deps): update dependencies (fastapi 0.167.0) (ecc5174)
+- chore(deps): update dependencies (uvicorn 0.56.0) (39ccc52)
+- chore(deps): update dependencies (fastapi 0.165.2) (0dc6023)
+- chore(deps): update dependencies (fastapi 0.165.1) (3943bb1)
+- chore(deps): update dependencies (uvicorn 0.55.0) (0344ace)
+- chore(deps): update dependencies (fastapi 0.165.0, pydantic 2.14.4) (17beaab)
+
+### 📦 Bumped Dependencies (4 packages)
+
+| Package | Previous | Updated | Scope |
+| :--- | :--- | :--- | :--- |
+| `fastapi` | `0.164.0` | **`0.168.4`** | Direct (`pyproject.toml`) |
+| `mcp` | `2.3.0` | **`2.4.0`** | Direct (`pyproject.toml`) |
+| `pydantic` | `2.14.3` | **`2.14.4`** | Direct (`pyproject.toml`) |
+| `uvicorn` | `0.54.0` | **`0.58.0`** | Direct (`pyproject.toml`) |
+
 ## [v0.2.6-deps](https://github.com/russellmilliner/upnote-api/releases/tag/v0.2.6-deps) — 2026-12-19
 
 ### 📦 Bumped Dependencies (3 packages)
