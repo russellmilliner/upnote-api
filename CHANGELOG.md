@@ -2,6 +2,24 @@
 
 All notable changes and bumped dependencies for `russellmilliner/upnote-api` are documented in this file.
 
+## [v0.2.8](https://github.com/russellmilliner/upnote-api/releases/tag/v0.2.8) — 2026-12-28
+
+### Highlights
+- Update Python dependencies: fastapi 0.170.0, mcp 2.4.1.
+
+### Commits
+- chore(deps): update dependencies (fastapi 0.170.0) (287fc59)
+- chore(deps): update dependencies (fastapi 0.169.1) (934ffa5)
+- chore(deps): update dependencies (fastapi 0.168.5) (149f6a5)
+- chore(deps): update dependencies (mcp 2.4.1) (e41e1f4)
+
+### 📦 Bumped Dependencies (2 packages)
+
+| Package | Previous | Updated | Scope |
+| :--- | :--- | :--- | :--- |
+| `fastapi` | `0.168.4` | **`0.170.0`** | Direct (`pyproject.toml`) |
+| `mcp` | `2.4.0` | **`2.4.1`** | Direct (`pyproject.toml`) |
+
 ## [v0.2.7-deps](https://github.com/russellmilliner/upnote-api/releases/tag/v0.2.7-deps) — 2026-12-28
 
 ### 📦 Bumped Dependencies (1 package)
